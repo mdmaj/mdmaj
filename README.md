@@ -1,108 +1,86 @@
-<!-- my name-->
+# 👋 Hi, I'm Md Mazid Hussain
 
-<h1 align="center">Hi 👋, I'm Md Mazid Hussain </h1></p>
+### Full-Stack Developer | Generative AI Enthusiast | Python Developer
 
-<!--Passionate about-->
+I’m a passionate developer from India who enjoys building scalable web applications and exploring AI-powered solutions.
 
-<h3 align="center">A Passionate Full-Stack Web AI Engineer, Python Developer from India 🚀</h3>
+I love working across the stack — from designing responsive user interfaces to developing backend APIs, integrating databases, and experimenting with Generative AI.
 
-<!--trophy-->
+- 🔭 Currently building full-stack and AI-powered applications.
+- 🌱 Learning Data Structures & Algorithms, Generative AI, and AI Agent development.
+- 💻 Interested in Full-Stack Development, Backend Engineering, and GenAI.
+- 🤝 Open to collaborating on interesting open-source projects.
+- 💬 Ask me about React, Node.js, Express.js, MongoDB, and web development.
+- 📫 Reach me at [**mdmazidkqr@gmail.com**](mailto\:mdmazidkqr@gmail.com)
+- 🌐 Portfolio: [mdmaj.in](https://www.mdmaj.in/)
 
-<p align="left"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=mdmaj&show_icons=true&locale=en&layout=compact" />
-  </a> 
-</p>
+---
+
+### 🚀 Featured Projects
+
+| Project                                                                     | Description                                                                         | Technologies                                   |
+| --------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ---------------------------------------------- |
+| [Multi-Agent AI Platform](https://github.com/mdmaj/multi-agent-ai-platform) | AI workspace with specialist agents, chat history, document workflows, and payments | React, Node.js, LangGraph, OpenRouter, MongoDB |
+| [Chatify](https://github.com/mdmaj)                                         | Real-time messaging application                                                     | React, Node.js, Socket.IO, MongoDB             |
+| [Prescripto](https://github.com/mdmaj)                                      | Healthcare management application for doctors and patients                          | React, Node.js, Express, MongoDB               |
+
+---
+
+### 🛠️ Tech Stack
+
+**Frontend Development**
 
 
-<!--profile views-->
-----
-<p align="left">  <img src="https://komarev.com/ghpvc/?username=mdmaj&label=Page%20views&color=0e75b6&style=flat" />
 
-----
-  
-<!-- 🧑‍💻Profile Overview -->
-  
-<h3> 👤Profile Overview: </h3>
 
- - 🌱 I’m currently learning DSA and Development.
 
- - 💬 Ask me about Full-Stack and DSA.
 
- - 👯 I’m looking to collaborate on open source projects related to web development.
+\
 
- -  📫 Reach me at: mdmazidkqr@gmail.com
 
- -  Portfolio :🧑‍💻 https://mdmaj.in/
-   
-  
-   
- 
------
-  
-<!--stay connected with me-->
+**Backend Development**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/md-mazid-hussain-maj1707/" target="blank">
-  <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Md Mazid Hussain" height="30" width="40" />
-</a>
-</p>
 
-<!--programming languages and tools-->
-----
-<h3 align="center">Programming languages and Tools:</h3>
-<p align="center" > 
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> 
-  <br> <br>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> 
 
-  <br><br>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a>
-  
-  <br><br>
-  
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> 
-  
-  <br><br>
-  <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> 
-  
-  <br><br>
-  
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> 
-  
-  <br><br>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> 
-  <br><br>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a>
-  
-  <br><br>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a>
-  
-  <br><br>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a>
-  
-  <br><br>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
-  
-  <br><br>
-  
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a>
-  <br><br>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  </p>
+\
 
-<!-- most used languages-->
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=mdmaj&show_icons=true&locale=en" />
-</p>
 
-<!--github stats-->
-<p>&nbsp;
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mdmaj" />
-</p>
+**Databases & Tools**
 
-<!--Github streak-->
 
-<!-- <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=mdmaj&" alt="Mazid Hussain" /></p> -->
-<!--END-->
+
+
+
+\
+
+
+**AI & Generative AI**
+
+
+
+\
+
+
+---
+
+### 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=mdmaj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=mdmaj\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub Stats" />   \<img height="165" src="[https://github-readme-streak-stats.herokuapp.com/?user=mdmaj&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=mdmaj\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=mdmaj&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=mdmaj\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+
+---
+
+### 🤝 Connect With Me
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/md-mazid-hussain-maj1707/](https://www.linkedin.com/in/md-mazid-hussain-maj1707/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/mdmaj](https://github.com/mdmaj)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a>   \<a href="[https://www.mdmaj.in/](https://www.mdmaj.in/)">     \<img src="[https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building, learning, and improving one project at a time. 🚀\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=mdmaj&label=Profile%20Views&color=blueviolet&style=flat](https://komarev.com/ghpvc/?username=mdmaj\&label=Profile%20Views\&color=blueviolet\&style=flat)" alt="Profile Views" />
+\</p>
